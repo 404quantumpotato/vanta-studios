@@ -1,0 +1,42 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 440 130"
+     role="img"
+     aria-labelledby="title">
+
+  <title id="title">Vanta Studios</title>
+
+  <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F0D29A"/>
+      <stop offset="50%" stop-color="#D5AE70"/>
+      <stop offset="100%" stop-color="#A77B43"/>
+    </linearGradient>
+  </defs>
+
+  <g transform="translate(18 12)">
+    <path d="M5 5 H37 L66 55 L95 5 H127 L75 111 H57 Z"
+          fill="url(#gold)"/>
+    <path d="M37 5 H65 L78 28 L64 52 Z"
+          fill="#F0D29A"/>
+    <path d="M75 111 L127 5 H95 L66 55 Z"
+          fill="#A77B43"/>
+  </g>
+
+  <path d="M166 25 V104"
+        stroke="#C5A46D"
+        stroke-width="1.5"/>
+
+  <text x="190" y="69"
+        fill="#F4F0E8"
+        font-family="Arial, sans-serif"
+        font-size="43"
+        font-weight="700"
+        letter-spacing="4">VANTA</text>
+
+  <text x="192" y="96"
+        fill="#D5AE70"
+        font-family="Arial, sans-serif"
+        font-size="18"
+        letter-spacing="8">STUDIOS</text>
+</svg>
